@@ -1,0 +1,97 @@
+Q1 What is a generic class? Why use generics?
+
+a class that works with a type u choose later, u write T in the class and pick the real type when u create the object, like List<int>
+we use generics so we write the code once and use it with any type, the compiler catches wrong types before running,
+and there is no casting, and no boxing with value types
+
+
+Q3 What are multiple type parameters?
+
+when the generic type takes more than one type, like Pair<TKey, TValue>, and each one can be a different type
+
+
+Q4 What is a generic method?
+
+a method that has its own type parameter, so it works with any type, and the class it is in doesnt have to be generic
+most of the time u dont write the type when u call it, the compiler knows it from the arguments
+
+
+Q6 What is a generic interface?
+
+an interface that has a type parameter, so the same contract can be used with different types,
+like IRepository<Student> and IRepository<Person>
+
+
+Q7 What is the 'struct' constraint?
+
+T must be a value type that is not nullable, like int, decimal, or any struct or enum
+
+
+Q8 What is the 'class' constraint?
+
+T must be a reference type, like string, or any class, interface, array or delegate
+
+
+Q9 What is the 'new()' constraint?
+
+T must have a public constructor with no parameters, so u can write new T() inside the generic code
+
+
+Q10 What is the interface constraint?
+
+T must implement that interface (or be the interface itself), so u can call the interface methods on T
+
+
+Q11 What is the base class constraint?
+
+T must be that class or a class that inherits from it, so u can use the members of the base class on T
+
+
+Q12 How do you apply multiple constraints?
+
+write them after where with a comma between them, like where T : Person, IPrintable, new()
+the class or struct or base class comes first, then the interfaces, and new() is after them
+if there is more than one type parameter, each one gets its own where
+
+
+Q13 What does the 'default' keyword do in generics?
+
+it gives the default value of T when u dont know what T is,
+0 for numbers, false for bool, null for reference types, and for a struct all its fields are default
+
+
+Q15 What is covariance? Explain the 'out' keyword.
+
+covariance means u can use a generic of the child type where a generic of the parent type is needed,
+like IEnumerable<object> list = new List<string>();
+out is written before T in an interface or a delegate, and it means T is only returned from the methods and never taken as a parameter,
+its safe because every string u get back is an object
+
+
+Q16 What is contravariance? Explain the 'in' keyword.
+
+contravariance is the opposite, u can use a generic of the parent type where a generic of the child type is needed,
+like Action<string> print = someActionOfObject; where someActionOfObject is Action<object>
+in is written before T in an interface or a delegate, and it means T is only taken as a parameter and never returned,
+its safe because a method that accepts any object can accept a string
+
+
+Q17 What is the difference between covariance and contravariance?
+
+covariance uses out, T is only returned, and it goes from child to parent, like IEnumerable<string> to IEnumerable<object>
+contravariance uses in, T is only a parameter, and it goes from parent to child, like Action<object> to Action<string>
+both work only with interfaces and delegates, and only with reference types
+
+
+Q18 How do static members work in generic types?
+
+each closed type has its own copy of the static members, so if Box<T> has a static count,
+Box<int> and Box<string> each have their own count, but all the Box<int> objects share the same one
+
+
+Q19 How can you inherit from a generic class?
+
+1) choose the type : class IntContainer : Container<int>
+2) keep it generic : class MyContainer<T> : Container<T>
+3) keep it generic and add more types : class MyContainer<T, U> : Container<T>
+if the parent has constraints, the child has to write the same constraints on its T when it stays generic

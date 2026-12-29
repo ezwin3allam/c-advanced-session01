@@ -1,0 +1,128 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\route\\C# Advanced Session01\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{825881FF-EDD5-5359-A19E-A8892E0B3A4A}|C# Advanced Session01.csproj|d:\\route\\c# advanced session01\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{825881FF-EDD5-5359-A19E-A8892E0B3A4A}|C# Advanced Session01.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{825881FF-EDD5-5359-A19E-A8892E0B3A4A}|C# Advanced Session01.csproj|d:\\route\\c# advanced session01\\theoretical.txt||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{825881FF-EDD5-5359-A19E-A8892E0B3A4A}|C# Advanced Session01.csproj|solutionrelative:theoretical.txt||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{825881FF-EDD5-5359-A19E-A8892E0B3A4A}|C# Advanced Session01.csproj|d:\\route\\c# advanced session01\\pair.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{825881FF-EDD5-5359-A19E-A8892E0B3A4A}|C# Advanced Session01.csproj|solutionrelative:pair.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{825881FF-EDD5-5359-A19E-A8892E0B3A4A}|C# Advanced Session01.csproj|d:\\route\\c# advanced session01\\iprintable.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{825881FF-EDD5-5359-A19E-A8892E0B3A4A}|C# Advanced Session01.csproj|solutionrelative:iprintable.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{825881FF-EDD5-5359-A19E-A8892E0B3A4A}|C# Advanced Session01.csproj|d:\\route\\c# advanced session01\\factory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{825881FF-EDD5-5359-A19E-A8892E0B3A4A}|C# Advanced Session01.csproj|solutionrelative:factory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{825881FF-EDD5-5359-A19E-A8892E0B3A4A}|C# Advanced Session01.csproj|d:\\route\\c# advanced session01\\cache.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{825881FF-EDD5-5359-A19E-A8892E0B3A4A}|C# Advanced Session01.csproj|solutionrelative:cache.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "theoretical.txt",
+              "DocumentMoniker": "D:\\route\\C# Advanced Session01\\theoretical.txt",
+              "RelativeDocumentMoniker": "theoretical.txt",
+              "ToolTip": "D:\\route\\C# Advanced Session01\\theoretical.txt",
+              "RelativeToolTip": "theoretical.txt",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003109|",
+              "WhenOpened": "2026-12-29T11:57:37.264Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\route\\C# Advanced Session01\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "D:\\route\\C# Advanced Session01\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAFUAAAAAAAAAAAAQwFkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-29T11:57:06.15Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Pair.cs",
+              "DocumentMoniker": "D:\\route\\C# Advanced Session01\\Pair.cs",
+              "RelativeDocumentMoniker": "Pair.cs",
+              "ToolTip": "D:\\route\\C# Advanced Session01\\Pair.cs",
+              "RelativeToolTip": "Pair.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-29T11:57:03.728Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "IPrintable.cs",
+              "DocumentMoniker": "D:\\route\\C# Advanced Session01\\IPrintable.cs",
+              "RelativeDocumentMoniker": "IPrintable.cs",
+              "ToolTip": "D:\\route\\C# Advanced Session01\\IPrintable.cs",
+              "RelativeToolTip": "IPrintable.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-29T11:57:02.208Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Factory.cs",
+              "DocumentMoniker": "D:\\route\\C# Advanced Session01\\Factory.cs",
+              "RelativeDocumentMoniker": "Factory.cs",
+              "ToolTip": "D:\\route\\C# Advanced Session01\\Factory.cs",
+              "RelativeToolTip": "Factory.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-29T11:57:00.408Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Cache.cs",
+              "DocumentMoniker": "D:\\route\\C# Advanced Session01\\Cache.cs",
+              "RelativeDocumentMoniker": "Cache.cs",
+              "ToolTip": "D:\\route\\C# Advanced Session01\\Cache.cs",
+              "RelativeToolTip": "Cache.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-29T11:56:51.294Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
